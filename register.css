@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    background-color: #eee;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    display: flex;
+}
+.btn {
+    height: 40px;
+    width: 100px;
+    font-weight: bold;
+    border-radius:  5px;
+}
+
+.btn-primary {
+    background-color: #0078aa;
+    color: white;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: rgb(15, 68, 68);
+}
+
+
+.container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
+    border: 2px solid black;
+    padding: 65px;
+    margin: 5px;
+    border-radius: 20px;
+    width: 400px;
+    height: 500px;
+}
+
+.btn-container {
+    text-align: right;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    box-sizing: border-box;
+}
+
+.float-end {
+    float: right;
+}
