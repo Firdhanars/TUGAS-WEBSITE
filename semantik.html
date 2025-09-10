@@ -1,13 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tentang HTML SEMANTIK</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artikel: HTML Semantik</title>
+  <link rel="stylesheet" href="semantik.css">
 </head>
 <body>
-    <h1>Article tentang HTML SEMANTIK</h1>
 
-    <article></article>
+    <header>
+        <div class="left">
+            <h2 class="logo">Website Blog</h2>
+        </div>
+        <div class="right">
+            <p class="user">Firdhan Arshavin</p>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="display.html">About</a></li>
+            <li><a href="semantik.html">Posts</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+
+  <main>
+    <article class="main-article">
+      <section>
+        <h2>Apa Itu HTML Semantik?</h2>
+        <p>
+          HTML semantik adalah penggunaan elemen-elemen HTML yang memiliki 
+          <strong>makna</strong> sesuai fungsinya. Dengan semantik, kita tidak hanya 
+          membuat tampilan, tapi juga memberi tahu browser, mesin pencari, dan 
+          pembaca layar tentang arti dari konten tersebut.
+        </p>
+      </section>
+
+      <br>
+
+      <section>
+        <h2>Mengapa HTML Semantik Penting?</h2>
+        <ul>
+          <li>Meningkatkan aksesibilitas bagi pengguna dengan screen reader</li>
+          <li>SEO lebih baik karena mesin pencari mudah memahami konten</li>
+          <li>Kode lebih rapi dan mudah dikelola</li>
+          <li>Mengikuti standar modern HTML5</li>
+        </ul>
+      </section>
+
+      <br>
+
+      <section>
+        <h2>Contoh Elemen HTML Semantik</h2>
+        <p>Berikut beberapa elemen semantik yang sering digunakan:</p>
+        <ul>
+          <li><code>&lt;header&gt;</code> → Bagian kepala halaman</li>
+          <li><code>&lt;nav&gt;</code> → Navigasi/menu</li>
+          <li><code>&lt;main&gt;</code> → Konten utama</li>
+          <li><code>&lt;article&gt;</code> → Artikel atau konten mandiri</li>
+          <li><code>&lt;section&gt;</code> → Bagian konten bertema</li>
+          <li><code>&lt;aside&gt;</code> → Sidebar/konten tambahan</li>
+          <li><code>&lt;footer&gt;</code> → Bagian bawah halaman</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+
 </body>
 </html>
