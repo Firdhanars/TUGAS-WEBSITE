@@ -8,49 +8,23 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
     <header>
         <div class="left">
-            <h2 class="logo">Website Page</h2>
+            <h2 class="logo">Website Blog</h2>
         </div>
         <div class="right">
-            <nav>
-                <ul>
-                    <li>
-                        <a href="index.html">Home</a>
-                    </li>
-                    <li>
-                        <a href="about.html">About</a>
-                    </li>
-                    <li>
-                        <a href="semantik.html">Posts</a>
-                    </li>
-                    <li>
-                        <a href="login.html">Login</a>
-                    </li>
-                </ul>
-            </nav>
+            <p class="user">Firdhan Arshavin</p>
         </div>
     </header>
-    <div class="hero">
-        <div class="hero-left">
-            <h2 class="hero-title">Blog Seputar Website</h2>
-            <br>
-            <p>
-                Website adalah sekumpulan halaman yang saling terhubung dan diakses melalui internet menggunakan browser
-                dengan
-                alamat domain tertentu. Website biasanya berisi informasi berupa teks, gambar, video, suara, atau
-                kombinasi
-                dari
-                semuanya, dan disimpan di server agar dapat diakses oleh pengguna kapan saja.
-            </p>
-            <br>
-            <button class="hero-button">Read More</button>
-        </div>
-        <div class="hero-right">
-            <img src="undraw_programmer_raqr.svg" alt="" class="hero-image">
-        </div>
-    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="display.html">About</a></li>
+            <li><a href="semantik.html">Posts</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
 
     <main>
         <article class="main-article">
@@ -137,12 +111,70 @@
                     dengan lebih mudah. Web 4.0 juga berusaha memperbaiki masalah desentralisasi yang ada di Web 3.0.
             </div>
         </div>
+
+
+        <div>
+        <article class="main-article">
+            <h2>Berita tentang Website</h2>
+            <br>
+            <br>
+            <img src="website.png" alt="" class="img-news">
+
+            <br>
+            <br>
+            <p>
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab dicta quibusdam nostrum molestias fugit,
+                sunt veniam neque eaque itaque corrupti dolorem, corporis autem? Rem modi ipsam reprehenderit? Itaque
+                ipsum in nesciunt harum fuga. Tenetur suscipit modi saepe quaerat natus voluptatem voluptatibus
+                eligendi! Error quibusdam provident vel qui modi inventore eveniet. Quia veritatis aspernatur obcaecati
+                a, quisquam inventore nostrum? Consectetur necessitatibus est explicabo cupiditate doloribus rerum.
+                Molestiae nisi eaque explicabo dolore inventore doloremque eos accusamus autem asperiores facilis
+                tenetur voluptatem ut, neque quidem hic beatae magni eveniet veniam odit sunt molestias ex quos ad!
+                Officiis repellat eum dolores distinctio tempore nesciunt.
+            </p>
+
+            <section class="comment">
+                <form>
+                    <fieldset>
+                        <legend>
+                            <h1>Komentar</h1>
+                        </legend>
+                        <label for="nama">Nama</label>
+                        <br>
+                        <input type="text" name="nama" id="nama" class="form-control" placeholder="Masukkan nama" />
+                        <br>
+                        <label for="email">Email</label>
+                        <br>
+                        <input type="email" name="email" id="email" class="form-control" placeholder="Masukkan Email" />
+                        <br>
+                        <label for="Komentar">Komentar</label>
+                        <br>
+                        <textarea name="komentar" id="komentar" cols="30" rows="10" placeholder="Masukkan komentar"
+                            class="form-desc"></textarea>
+                        <br>
+                        <label for="rate">Rating</label>
+                        <br>
+                        <input type="radio" name="rate">1
+                        <input type="radio" name="rate">2
+                        <input type="radio" name="rate">3
+                        <input type="radio" name="rate">4
+                        <input type="radio" name="rate">5
+                        <br />
+                        <br />
+                        <button class="btn btn-primary float-end">Kirim</button>
+
+                    </fieldset>
+                </form>
+            </section>
+
+        </article>
+        </div>
     </main>
 
-    <br>    
+    <br>
 
-    <footer class="row">
-        <p>&copy; 2025 Ucup Inc. Hak cipta dilindungi undang-undang</p>
+    <footer>
+        <p>&copy;2025 Firdhan Inc. Hak cipta dilindungin undang undang</p>
     </footer>
 </body>
 
